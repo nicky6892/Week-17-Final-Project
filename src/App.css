@@ -1,0 +1,99 @@
+/* src/App.css */
+
+:root {
+  --background-color: #414141;
+  --text-color: #e0e0e0;
+  --accent-color: #4fc1ff;
+  --danger-color: #dc3545;
+}
+
+/* Overall body and root styling */
+body, #root {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: var(--background-color) !important;
+  border-bottom: 1px solid #444;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: var(--text-color) !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+/* Card styling */
+.card {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  border: 1px solid #444;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Titles */
+.card-title {
+  color: var(--text-color);
+}
+
+.card-title a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.card-title a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+/* Primary Button (Add/Update/Submit) */
+.btn-primary {
+  background-color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--background-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: #66d9ef !important;
+  border-color: #66d9ef !important;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.85em;
+  padding: 0.4em 0.7em;
+  border-radius: 0.25rem;
+  font-weight: normal;
+  background-color: var(--accent-color) !important;
+  color: var(--background-color) !important;
+}
+
+/* Action Buttons */
+.btn-success { /* Watched button */
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #fff !important;
+}
+
+.btn-warning { /* Favorite button */
+  background-color: #ffc107 !important;
+  border-color: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.btn-danger { /* Delete button */
+  background-color: var(--danger-color) !important;
+  border-color: var(--danger-color) !important;
+  color: #fff !important;
+}
